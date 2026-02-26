@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Landscape - Grade 6</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e6f2ff, #ffffff);
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #003366;
+}
+
+button {
+    display: block;
+    margin: 10px auto 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.question-box {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.question-box:hover {
+    background-color: #f0f8ff;
+}
+
+.answer {
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s;
+    color: #006600;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.question-box:hover .answer {
+    visibility: visible;
+    opacity: 1;
+}
+
+.ar {
+    display: none;
+    direction: rtl;
+    text-align: right;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1 class="en">UAE Landscape – Grade 6</h1>
+<h1 class="ar">التضاريس في دولة الإمارات – الصف السادس</h1>
+
+<button onclick="toggleLanguage()">Switch to Arabic / التبديل إلى العربية</button>
+
+<!-- Question 1 -->
+<div class="question-box">
+    <div class="en">
+        1. What is the largest type of landscape in the UAE?
+        <div class="answer">Desert landscape.</div>
+    </div>
+    <div class="ar">
+        1. ما أكبر نوع من التضاريس في دولة الإمارات؟
+        <div class="answer">البيئة الصحراوية.</div>
+    </div>
+</div>
+
+<!-- Question 2 -->
+<div class="question-box">
+    <div class="en">
+        2. Name the mountain range located in eastern UAE.
+        <div class="answer">Hajar Mountains.</div>
+    </div>
+    <div class="ar">
+        2. ما اسم السلسلة الجبلية في شرق الدولة؟
+        <div class="answer">جبال الحجر.</div>
+    </div>
+</div>
+
+<!-- Question 3 -->
+<div class="question-box">
+    <div class="en">
+        3. Which landscape is found along the UAE coastline?
+        <div class="answer">Coastal plains.</div>
+    </div>
+    <div class="ar">
+        3. أي نوع من التضاريس يوجد على الساحل؟
+        <div class="answer">السهول الساحلية.</div>
+    </div>
+</div>
+
+<!-- Question 4 -->
+<div class="question-box">
+    <div class="en">
+        4. What is an oasis?
+        <div class="answer">A fertile area in the desert with water.</div>
+    </div>
+    <div class="ar">
+        4. ما هي الواحة؟
+        <div class="answer">منطقة خصبة في الصحراء تحتوي على ماء.</div>
+    </div>
+</div>
+
+<!-- Question 5 -->
+<div class="question-box">
+    <div class="en">
+        5. Name one famous desert in the UAE.
+        <div class="answer">Rub' al Khali (Empty Quarter).</div>
+    </div>
+    <div class="ar">
+        5. اذكر اسم صحراء مشهورة في الإمارات.
+        <div class="answer">صحراء الربع الخالي.</div>
+    </div>
+</div>
+
+<!-- Question 6 -->
+<div class="question-box">
+    <div class="en">
+        6. What is the importance of mountains in the UAE?
+        <div class="answer">They affect climate and provide natural resources.</div>
+    </div>
+    <div class="ar">
+        6. ما أهمية الجبال في دولة الإمارات؟
+        <div class="answer">تؤثر في المناخ وتوفر موارد طبيعية.</div>
+    </div>
+</div>
+
+<!-- Question 7 -->
+<div class="question-box">
+    <div class="en">
+        7. What separates the coastal plains from the desert?
+        <div class="answer">Sand dunes.</div>
+    </div>
+    <div class="ar">
+        7. ماذا يفصل السهول الساحلية عن الصحراء؟
+        <div class="answer">الكثبان الرملية.</div>
+    </div>
+</div>
+
+<!-- Question 8 -->
+<div class="question-box">
+    <div class="en">
+        8. In which emirate are most mountains located?
+        <div class="answer">Fujairah and Ras Al Khaimah.</div>
+    </div>
+    <div class="ar">
+        8. في أي إمارة تتركز الجبال بشكل أكبر؟
+        <div class="answer">الفجيرة ورأس الخيمة.</div>
+    </div>
+</div>
+
+<!-- Question 9 -->
+<div class="question-box">
+    <div class="en">
+        9. What type of climate dominates the UAE?
+        <div class="answer">Hot desert climate.</div>
+    </div>
+    <div class="ar">
+        9. ما نوع المناخ السائد في دولة الإمارات؟
+        <div class="answer">مناخ صحراوي حار.</div>
+    </div>
+</div>
+
+<!-- Question 10 -->
+<div class="question-box">
+    <div class="en">
+        10. Why are coastal areas important?
+        <div class="answer">They support trade, fishing, and tourism.</div>
+    </div>
+    <div class="ar">
+        10. لماذا تعد المناطق الساحلية مهمة؟
+        <div class="answer">تدعم التجارة والصيد والسياحة.</div>
+    </div>
+</div>
+
+</div>
+
+<script>
+function toggleLanguage() {
+    const enElements = document.querySelectorAll('.en');
+    const arElements = document.querySelectorAll('.ar');
+
+    enElements.forEach(el => {
+        el.style.display = el.style.display === 'none' ? 'block' : 'none';
+    });
+
+    arElements.forEach(el => {
+        el.style.display = el.style.display === 'block' ? 'none' : 'block';
+    });
+}
+</script>
+
+</body>
+</html>
